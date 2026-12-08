@@ -12,3 +12,6 @@ output/
 # Generated figures
 figures/
 
+
+__pycache__/
+*.py[cod]
